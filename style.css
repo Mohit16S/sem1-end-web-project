@@ -1,0 +1,155 @@
+
+body {
+  background: #f4f6fb;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* ---------- LOGIN ---------- */
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.login-left {
+  flex: 1;
+  background: url("https://cdn-icons-png.flaticon.com/512/906/906334.png") no-repeat center;
+  background-size: 65%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(0, 0, 0);
+}
+
+.login-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fb;
+}
+
+.login-card {
+  width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- SIDEBAR ---------- */
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  background: linear-gradient(135deg, #a80c0c, #000000);
+  color: white;
+  position: fixed;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  text-decoration: none;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateX(6px);
+}
+
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+/* ---------- MAIN ---------- */
+.main {
+  margin-left: 260px;
+  padding: 30px;
+}
+
+/* ---------- CARDS ---------- */
+.card {
+  border-radius: 16px;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.summary {
+  background: linear-gradient(135deg, #000000, #185a9d);
+  color: white;
+}
+
+/* ---------- PROFIT TAG ---------- */
+.profit-positive {
+  background: #d4edda;
+  color: #155724;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.profit-negative {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 5px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* ---------- SUGGESTIONS ---------- */
+#suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.suggestion {
+  background: #fff3cd;
+  border-left: 6px solid #ffc107;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1 1 100%;
+}
+
+.success-msg {
+  background: #d4edda;
+  border-left: 6px solid #28a745;
+}
+
+@media (min-width: 768px) {
+  .suggestion {
+    flex: 1 1 calc(50% - 12px);
+  }
+}
+
+/* ---------- WELCOME ACTIONS ---------- */
+.action-btn {
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-weight: 600;
+}
+
+/* EMI */
+.emi-result {
+  background: #e0f2fe;
+  padding: 15px;
+  border-radius: 12px;
+  font-weight: 600
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #f4f6fb;
+  margin-top: 30px;
+  color: #555;
+} 

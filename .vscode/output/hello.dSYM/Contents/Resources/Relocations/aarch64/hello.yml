@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/mohit/Desktop/WEB SEM END/.vscode/output/hello'
+relocations:     []
+...
